@@ -1,6 +1,6 @@
-ores
-power
-machines
-weapons
-armor
-items
+* ores
+* power
+* machines
+* weapons
+* armor
+* items
